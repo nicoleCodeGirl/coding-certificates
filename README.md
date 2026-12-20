@@ -35,14 +35,14 @@ Built the My Dosha Tea small-business website with WordPress and Elementor, teac
 
 ## Other training
 
-AWS Skill Builder, March 2024 — certificate images are in the [aws folder](certificate-folders/aws):
+AWS Skill Builder, March 2024 — certificate images are in the [AWS Certificates folder](certificate-folders/AWS%20Certificates):
 - Introduction to AWS CodePipeline
 - Introduction to AWS CodeCommit
 - Introduction to AWS CodeBuild
 - AWS Command Line Interface (CLI) Basics
 - AWS Skill Builder Learner Guide
 
-Udemy — certificate image is in the [udemy folder](certificate-folders/udemy):
+Udemy — certificate image is in the [Udemy Certificates folder](certificate-folders/Udemy%20Certificates):
 - GitHub Ultimate: Mastering Git & GitHub (July 2024)
 
 ## Other education
