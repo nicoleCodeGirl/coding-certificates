@@ -7,12 +7,12 @@ I'm Nicole, a web and game developer. This repo collects the certificates from m
 ### Front End Development: JavaScript, React
 Completed February 25, 2025 — approximately 255 hours of training building interactive user interfaces with React.
 
-![Code the Dream Front End Development certificate](CTD%20Certificates/code-the-dream-front-end-react.jpg)
+![Code the Dream Front End Development certificate](certificate-folders/CTD%20Certificates/code-the-dream-front-end-react.jpg)
 
 ### Intro to Programming (Programming Basics)
 Completed January 31, 2023 — approximately 240 hours of training in HTML, CSS, and JavaScript fundamentals.
 
-![Code the Dream Intro to Programming certificate](CTD%20Certificates/code-the-dream-intro-to-programming.jpg)
+![Code the Dream Intro to Programming certificate](certificate-folders/CTD%20Certificates/code-the-dream-intro-to-programming.jpg)
 
 ### In progress
 - **Node.js/Express (Node 27.1)** — January–April 2027
@@ -35,7 +35,7 @@ Built the My Dosha Tea small-business website with WordPress and Elementor, teac
 
 ## Other training
 
-AWS Skill Builder, March 2024 — certificate images are in the [aws folder](aws):
+AWS Skill Builder, March 2024 — certificate images are in the [aws folder](certificate-folders/aws):
 - Introduction to AWS CodePipeline
 - Introduction to AWS CodeCommit
 - Introduction to AWS CodeBuild
