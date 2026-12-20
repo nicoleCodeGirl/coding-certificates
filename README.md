@@ -35,7 +35,7 @@ Built the My Dosha Tea small-business website with WordPress and Elementor, teac
 
 ## Other training
 
-AWS Skill Builder, March 2024:
+AWS Skill Builder, March 2024 — certificate images are in the [aws folder](aws):
 - Introduction to AWS CodePipeline
 - Introduction to AWS CodeCommit
 - Introduction to AWS CodeBuild
