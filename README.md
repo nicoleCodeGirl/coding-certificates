@@ -42,7 +42,7 @@ AWS Skill Builder, March 2024 — certificate images are in the [aws folder](cer
 - AWS Command Line Interface (CLI) Basics
 - AWS Skill Builder Learner Guide
 
-Udemy — certificate image is in the [udemy folder](certificate-folders/udemy):
+Udemy — certificate image is in the [Udemy Certificates folder](Udemy%20Certificates):
 - GitHub Ultimate: Mastering Git & GitHub (July 2024)
 
 ## Other education
