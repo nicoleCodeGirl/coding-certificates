@@ -7,12 +7,12 @@ I'm Nicole, a web and game developer. This repo collects the certificates from m
 ### Front End Development: JavaScript, React
 Completed February 25, 2025 — approximately 255 hours of training building interactive user interfaces with React.
 
-![Code the Dream Front End Development certificate](images/code-the-dream-front-end-react.png)
+![Code the Dream Front End Development certificate](images/code-the-dream-front-end-react.jpg)
 
 ### Intro to Programming (Programming Basics)
 Completed January 31, 2023 — approximately 240 hours of training in HTML, CSS, and JavaScript fundamentals.
 
-![Code the Dream Intro to Programming certificate](images/code-the-dream-intro-to-programming.png)
+![Code the Dream Intro to Programming certificate](images/code-the-dream-intro-to-programming.jpg)
 
 ### In progress
 - **Node.js/Express (Node 27.1)** — January–April 2027
